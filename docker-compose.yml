@@ -1,0 +1,88 @@
+services:
+  db:
+    build:
+      context: .
+      dockerfile: database/Dockerfile
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-profit_intelligence}
+      POSTGRES_USER: ${POSTGRES_USER:-profit_demo}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-local-demo-password}
+      ENTERPRISE_OWNER_PASSWORD: ${ENTERPRISE_OWNER_PASSWORD:-local-owner-password}
+      ENTERPRISE_APP_PASSWORD: ${ENTERPRISE_APP_PASSWORD:-local-app-password}
+      ENTERPRISE_READER_PASSWORD: ${ENTERPRISE_READER_PASSWORD:-local-reader-password}
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U \"$$POSTGRES_USER\" -d \"$$POSTGRES_DB\""]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    environment:
+      APP_ENVIRONMENT: ${APP_ENVIRONMENT:-development}
+      EXECUTION_MODE: ${EXECUTION_MODE:-demonstration}
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+      POSTGRES_HOST: db
+      POSTGRES_DB: ${POSTGRES_DB:-profit_intelligence}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      INVESTIGATION_MODEL: ${INVESTIGATION_MODEL:-gpt-5-mini}
+      INVESTIGATION_PROVIDER_TIMEOUT: ${INVESTIGATION_PROVIDER_TIMEOUT:-25}
+      INVESTIGATION_INPUT_PER_MILLION: ${INVESTIGATION_INPUT_PER_MILLION:-}
+      INVESTIGATION_OUTPUT_PER_MILLION: ${INVESTIGATION_OUTPUT_PER_MILLION:-}
+      ENTERPRISE_READER_PASSWORD: ${ENTERPRISE_READER_PASSWORD:-local-reader-password}
+      POSTGRES_USER: profit_app
+      POSTGRES_PASSWORD: ${ENTERPRISE_APP_PASSWORD:-local-app-password}
+    ports:
+      - "127.0.0.1:${BACKEND_PORT:-8086}:8080"
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8080/health/ready', timeout=5).close()"]
+      interval: 5s
+      timeout: 6s
+      retries: 12
+
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    environment:
+      API_PROXY_TARGET: http://backend:8080
+    ports:
+      - "127.0.0.1:${FRONTEND_PORT:-8085}:8080"
+    depends_on:
+      backend:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:8080/').then(r => { if (!r.ok) process.exit(1) }).catch(() => process.exit(1))"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+
+  data:
+    profiles: ["data"]
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+      target: tools
+    environment:
+      POSTGRES_HOST: db
+      POSTGRES_DB: ${POSTGRES_DB:-profit_intelligence}
+      POSTGRES_USER: profit_owner
+      POSTGRES_PASSWORD: ${ENTERPRISE_OWNER_PASSWORD:-local-owner-password}
+      ENTERPRISE_APP_PASSWORD: ${ENTERPRISE_APP_PASSWORD:-local-app-password}
+      ENTERPRISE_READER_PASSWORD: ${ENTERPRISE_READER_PASSWORD:-local-reader-password}
+    volumes:
+      - evaluation-manifests:/evaluation
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  postgres-data:
+  evaluation-manifests:

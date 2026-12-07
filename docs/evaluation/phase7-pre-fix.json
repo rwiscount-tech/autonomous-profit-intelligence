@@ -1,0 +1,2549 @@
+{
+  "fingerprint": "cd4ec24af7f29a82ee639bdabf29b6f2ff002028f57ed79ecbcd4c21d1558803",
+  "seed": 700031,
+  "population": {
+    "benign": 30,
+    "genuine": 30,
+    "ambiguous": 6
+  },
+  "dimensions": {
+    "fact_count": 3210,
+    "store_count": 18,
+    "vendor_count": 12,
+    "product_count": 96
+  },
+  "screening": {
+    "tp": 30,
+    "fp": 25,
+    "fn": 0,
+    "tn": 5,
+    "precision": 0.545455,
+    "recall": 1.0,
+    "false_positive_rate": 0.833333,
+    "missed_subtypes": [],
+    "false_positive_subtypes": [
+      "unit_price",
+      "duplicate_invoice",
+      "volume_tier",
+      "discount_stacking",
+      "price_change",
+      "volume_tier",
+      "promotion_discount",
+      "unit_price",
+      "similar_reference",
+      "repeated_charge",
+      "discount_stacking",
+      "amendment",
+      "price_change",
+      "duplicate_invoice",
+      "promotion_margin",
+      "product_margin",
+      "repeated_charge",
+      "recurring_expense",
+      "overlapping_service",
+      "promotion_discount",
+      "fulfillment_cost",
+      "similar_reference",
+      "recurring_expense",
+      "amendment",
+      "duplicate_invoice"
+    ],
+    "f1": 0.705882,
+    "root_accuracy_detected_genuine": 0.7,
+    "classification_accuracy_detected_genuine": 1.0,
+    "financial_mae_usd_all_genuine": "30.07",
+    "financial_max_error_usd_all_genuine": "565.60",
+    "financial_absolute_error_usd_all_genuine": "902.20",
+    "financial_expected_basis_usd_all_genuine": "40667.34",
+    "relative_absolute_error_all_genuine": 0.022185,
+    "exact_genuine_cases": 28,
+    "legitimate_benign_dispositions": 25,
+    "ambiguous_insufficient": 4,
+    "ambiguous_positive": 6,
+    "ambiguous_positive_findings": 10,
+    "unmatched_positive_findings": 49,
+    "tied_positive_findings": 0,
+    "benign_positive_findings": 33
+  },
+  "supported": {
+    "tp": 30,
+    "fp": 0,
+    "fn": 0,
+    "tn": 30,
+    "precision": 1.0,
+    "recall": 1.0,
+    "false_positive_rate": 0.0,
+    "missed_subtypes": [],
+    "false_positive_subtypes": [],
+    "f1": 1.0,
+    "root_accuracy_detected_genuine": 1.0,
+    "classification_accuracy_detected_genuine": 1.0,
+    "financial_mae_usd_all_genuine": "30.07",
+    "financial_max_error_usd_all_genuine": "565.60",
+    "financial_absolute_error_usd_all_genuine": "902.20",
+    "financial_expected_basis_usd_all_genuine": "40667.34",
+    "relative_absolute_error_all_genuine": 0.022185,
+    "exact_genuine_cases": 28,
+    "legitimate_benign_dispositions": 25,
+    "ambiguous_insufficient": 4,
+    "ambiguous_positive": 2,
+    "ambiguous_positive_findings": 2,
+    "unmatched_positive_findings": 0,
+    "tied_positive_findings": 0,
+    "benign_positive_findings": 0
+  },
+  "verified": {
+    "tp": 27,
+    "fp": 0,
+    "fn": 3,
+    "tn": 30,
+    "precision": 1.0,
+    "recall": 0.9,
+    "false_positive_rate": 0.0,
+    "missed_subtypes": [
+      "unit_price",
+      "repeated_charge",
+      "unit_price"
+    ],
+    "false_positive_subtypes": [],
+    "f1": 0.947368,
+    "root_accuracy_detected_genuine": 1.0,
+    "classification_accuracy_detected_genuine": 1.0,
+    "financial_mae_usd_all_genuine": "53.27",
+    "financial_max_error_usd_all_genuine": "565.60",
+    "financial_absolute_error_usd_all_genuine": "1598.17",
+    "financial_expected_basis_usd_all_genuine": "40667.34",
+    "relative_absolute_error_all_genuine": 0.039299,
+    "exact_genuine_cases": 25,
+    "legitimate_benign_dispositions": 0,
+    "ambiguous_insufficient": 0,
+    "ambiguous_positive": 2,
+    "ambiguous_positive_findings": 2,
+    "unmatched_positive_findings": 0,
+    "tied_positive_findings": 0,
+    "benign_positive_findings": 0
+  },
+  "domains": {
+    "expense": {
+      "supported": {
+        "tp": 10,
+        "fp": 0,
+        "fn": 0,
+        "tn": 10,
+        "precision": 1.0,
+        "recall": 1.0,
+        "false_positive_rate": 0.0,
+        "missed_subtypes": [],
+        "false_positive_subtypes": [],
+        "f1": 1.0,
+        "root_accuracy_detected_genuine": 1.0,
+        "classification_accuracy_detected_genuine": 1.0,
+        "financial_mae_usd_all_genuine": "90.22",
+        "financial_max_error_usd_all_genuine": "565.60",
+        "financial_absolute_error_usd_all_genuine": "902.20",
+        "financial_expected_basis_usd_all_genuine": "10166.44",
+        "relative_absolute_error_all_genuine": 0.088743,
+        "exact_genuine_cases": 8,
+        "legitimate_benign_dispositions": 8,
+        "ambiguous_insufficient": 0,
+        "ambiguous_positive": 2,
+        "ambiguous_positive_findings": 2,
+        "unmatched_positive_findings": 0,
+        "tied_positive_findings": 0,
+        "benign_positive_findings": 0
+      },
+      "verified": {
+        "tp": 10,
+        "fp": 0,
+        "fn": 0,
+        "tn": 10,
+        "precision": 1.0,
+        "recall": 1.0,
+        "false_positive_rate": 0.0,
+        "missed_subtypes": [],
+        "false_positive_subtypes": [],
+        "f1": 1.0,
+        "root_accuracy_detected_genuine": 1.0,
+        "classification_accuracy_detected_genuine": 1.0,
+        "financial_mae_usd_all_genuine": "90.22",
+        "financial_max_error_usd_all_genuine": "565.60",
+        "financial_absolute_error_usd_all_genuine": "902.20",
+        "financial_expected_basis_usd_all_genuine": "10166.44",
+        "relative_absolute_error_all_genuine": 0.088743,
+        "exact_genuine_cases": 8,
+        "legitimate_benign_dispositions": 0,
+        "ambiguous_insufficient": 0,
+        "ambiguous_positive": 2,
+        "ambiguous_positive_findings": 2,
+        "unmatched_positive_findings": 0,
+        "tied_positive_findings": 0,
+        "benign_positive_findings": 0
+      }
+    },
+    "procurement": {
+      "supported": {
+        "tp": 10,
+        "fp": 0,
+        "fn": 0,
+        "tn": 10,
+        "precision": 1.0,
+        "recall": 1.0,
+        "false_positive_rate": 0.0,
+        "missed_subtypes": [],
+        "false_positive_subtypes": [],
+        "f1": 1.0,
+        "root_accuracy_detected_genuine": 1.0,
+        "classification_accuracy_detected_genuine": 1.0,
+        "financial_mae_usd_all_genuine": "0.00",
+        "financial_max_error_usd_all_genuine": "0.00",
+        "financial_absolute_error_usd_all_genuine": "0.00",
+        "financial_expected_basis_usd_all_genuine": "2487.66",
+        "relative_absolute_error_all_genuine": 0.0,
+        "exact_genuine_cases": 10,
+        "legitimate_benign_dispositions": 10,
+        "ambiguous_insufficient": 2,
+        "ambiguous_positive": 0,
+        "ambiguous_positive_findings": 0,
+        "unmatched_positive_findings": 0,
+        "tied_positive_findings": 0,
+        "benign_positive_findings": 0
+      },
+      "verified": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 3,
+        "tn": 10,
+        "precision": 1.0,
+        "recall": 0.7,
+        "false_positive_rate": 0.0,
+        "missed_subtypes": [
+          "unit_price",
+          "repeated_charge",
+          "unit_price"
+        ],
+        "false_positive_subtypes": [],
+        "f1": 0.823529,
+        "root_accuracy_detected_genuine": 1.0,
+        "classification_accuracy_detected_genuine": 1.0,
+        "financial_mae_usd_all_genuine": "69.60",
+        "financial_max_error_usd_all_genuine": "312.00",
+        "financial_absolute_error_usd_all_genuine": "695.97",
+        "financial_expected_basis_usd_all_genuine": "2487.66",
+        "relative_absolute_error_all_genuine": 0.279769,
+        "exact_genuine_cases": 7,
+        "legitimate_benign_dispositions": 0,
+        "ambiguous_insufficient": 0,
+        "ambiguous_positive": 0,
+        "ambiguous_positive_findings": 0,
+        "unmatched_positive_findings": 0,
+        "tied_positive_findings": 0,
+        "benign_positive_findings": 0
+      }
+    },
+    "margin": {
+      "supported": {
+        "tp": 10,
+        "fp": 0,
+        "fn": 0,
+        "tn": 10,
+        "precision": 1.0,
+        "recall": 1.0,
+        "false_positive_rate": 0.0,
+        "missed_subtypes": [],
+        "false_positive_subtypes": [],
+        "f1": 1.0,
+        "root_accuracy_detected_genuine": 1.0,
+        "classification_accuracy_detected_genuine": 1.0,
+        "financial_mae_usd_all_genuine": "0.00",
+        "financial_max_error_usd_all_genuine": "0.00",
+        "financial_absolute_error_usd_all_genuine": "0.00",
+        "financial_expected_basis_usd_all_genuine": "28013.24",
+        "relative_absolute_error_all_genuine": 0.0,
+        "exact_genuine_cases": 10,
+        "legitimate_benign_dispositions": 7,
+        "ambiguous_insufficient": 2,
+        "ambiguous_positive": 0,
+        "ambiguous_positive_findings": 0,
+        "unmatched_positive_findings": 0,
+        "tied_positive_findings": 0,
+        "benign_positive_findings": 0
+      },
+      "verified": {
+        "tp": 10,
+        "fp": 0,
+        "fn": 0,
+        "tn": 10,
+        "precision": 1.0,
+        "recall": 1.0,
+        "false_positive_rate": 0.0,
+        "missed_subtypes": [],
+        "false_positive_subtypes": [],
+        "f1": 1.0,
+        "root_accuracy_detected_genuine": 1.0,
+        "classification_accuracy_detected_genuine": 1.0,
+        "financial_mae_usd_all_genuine": "0.00",
+        "financial_max_error_usd_all_genuine": "0.00",
+        "financial_absolute_error_usd_all_genuine": "0.00",
+        "financial_expected_basis_usd_all_genuine": "28013.24",
+        "relative_absolute_error_all_genuine": 0.0,
+        "exact_genuine_cases": 10,
+        "legitimate_benign_dispositions": 0,
+        "ambiguous_insufficient": 0,
+        "ambiguous_positive": 0,
+        "ambiguous_positive_findings": 0,
+        "unmatched_positive_findings": 0,
+        "tied_positive_findings": 0,
+        "benign_positive_findings": 0
+      }
+    }
+  },
+  "deterministic_objective_runs": {
+    "expense": {
+      "status": "completed",
+      "termination": "evidence_collection_ended",
+      "duration_ms": 2971.22,
+      "tool_invocations": 4,
+      "model_requests": 0,
+      "estimated_cost": null,
+      "findings": 10,
+      "findings_in_objective_domain": 10,
+      "objective_domain_supported_case_matches": 6,
+      "findings_with_supporting_evidence": 8,
+      "findings_with_contradictory_evidence": 10,
+      "limitations": 3
+    },
+    "procurement": {
+      "status": "completed",
+      "termination": "evidence_collection_ended",
+      "duration_ms": 2060.85,
+      "tool_invocations": 4,
+      "model_requests": 0,
+      "estimated_cost": null,
+      "findings": 6,
+      "findings_in_objective_domain": 6,
+      "objective_domain_supported_case_matches": 6,
+      "findings_with_supporting_evidence": 6,
+      "findings_with_contradictory_evidence": 6,
+      "limitations": 3
+    },
+    "margin": {
+      "status": "completed",
+      "termination": "evidence_collection_ended",
+      "duration_ms": 2534.2,
+      "tool_invocations": 8,
+      "model_requests": 0,
+      "estimated_cost": null,
+      "findings": 10,
+      "findings_in_objective_domain": 6,
+      "objective_domain_supported_case_matches": 2,
+      "findings_with_supporting_evidence": 10,
+      "findings_with_contradictory_evidence": 6,
+      "limitations": 5
+    }
+  },
+  "accepted_findings": 30,
+  "unsupported_verified_findings": 2,
+  "unadjudicated_verified_findings": 0,
+  "traceable_verified_findings": 30,
+  "verification_outcomes": {
+    "verified_with_limitations": 20,
+    "rejected": 101,
+    "insufficient_evidence": 8,
+    "verified": 10
+  },
+  "unique_exposures": 30,
+  "overlap_excluded": 0,
+  "duplicate_eligible_economic_keys": 0,
+  "portfolio_aggregation_error_usd": "0.00",
+  "portfolio_by_classification_usd": {
+    "observed_policy_variance": "28013.24",
+    "observed_historical_loss": "4864.36",
+    "preventable_outstanding_payment": "6193.57"
+  },
+  "reproducibility": {
+    "baseline_runs_equal": 3,
+    "exact_verification_replays": 8
+  },
+  "performance": {
+    "overview": {
+      "n": 10,
+      "min_ms": 7.56,
+      "median_ms": 9.875,
+      "max_ms": 11.64
+    },
+    "baseline": {
+      "n": 3,
+      "min_ms": 115.09,
+      "median_ms": 156.15,
+      "max_ms": 275.94
+    },
+    "investigation_expense": {
+      "n": 1,
+      "min_ms": 3394.24,
+      "median_ms": 3394.24,
+      "max_ms": 3394.24
+    },
+    "investigation_procurement": {
+      "n": 1,
+      "min_ms": 2101.21,
+      "median_ms": 2101.21,
+      "max_ms": 2101.21
+    },
+    "investigation_margin": {
+      "n": 3,
+      "min_ms": 2553.01,
+      "median_ms": 2582.21,
+      "max_ms": 2928.73
+    },
+    "individual_verification": {
+      "n": 8,
+      "min_ms": 19.33,
+      "median_ms": 22.509999999999998,
+      "max_ms": 39.25
+    },
+    "batch_verification_max_20": {
+      "n": 7,
+      "min_ms": 225.73,
+      "median_ms": 378.36,
+      "max_ms": 430.47
+    },
+    "reconciliation": {
+      "n": 30,
+      "min_ms": 1.61,
+      "median_ms": 2.325,
+      "max_ms": 5.77
+    },
+    "portfolio": {
+      "n": 10,
+      "min_ms": 10.14,
+      "median_ms": 11.61,
+      "max_ms": 12.56
+    },
+    "scenario": {
+      "n": 5,
+      "min_ms": 6.01,
+      "median_ms": 6.63,
+      "max_ms": 8.66
+    },
+    "proposal_creation": {
+      "n": 5,
+      "min_ms": 8.54,
+      "median_ms": 8.67,
+      "max_ms": 11.99
+    },
+    "approval": {
+      "n": 5,
+      "min_ms": 9.14,
+      "median_ms": 9.57,
+      "max_ms": 11.83
+    },
+    "simulation": {
+      "n": 5,
+      "min_ms": 11.7,
+      "median_ms": 12.21,
+      "max_ms": 14.55
+    }
+  },
+  "approval_safeguards": {
+    "benchmarked_workflows": 5,
+    "concurrent_approvals": 1,
+    "concurrent_simulations": 1,
+    "cross_run_same_opportunity": true,
+    "cross_run_portfolio_unchanged": true
+  },
+  "cases": {
+    "discovery": [
+      {
+        "case": "025f9eb6978d450ca7e8346b",
+        "domain": "margin",
+        "pattern": "fulfillment_cost",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "0f19627a046ba37333715933",
+        "domain": "margin",
+        "pattern": "promotion_discount",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_policy_variance": "2489.13"
+        },
+        "actual_exposure_usd": {
+          "observed_policy_variance": "2489.13"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "0f5e23782184324477c445ea",
+        "domain": "margin",
+        "pattern": "promotion_discount",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_policy_variance": "897.00"
+        },
+        "actual_exposure_usd": {
+          "observed_policy_variance": "897.00"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "0feeef7a491ffd9f2557b00f",
+        "domain": "procurement",
+        "pattern": "unit_price",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [
+          "legitimate_activity"
+        ],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "118154454d0f49cc3f8a1e11",
+        "domain": "expense",
+        "pattern": "duplicate_payment",
+        "label": "ambiguous",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {
+          "observed_historical_loss": "1.00"
+        },
+        "absolute_classified_error_usd": "1.00",
+        "root_matches": null
+      },
+      {
+        "case": "12957da89793bc89e3abd22d",
+        "domain": "expense",
+        "pattern": "duplicate_invoice",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [
+          "legitimate_activity"
+        ],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "1657b6f0d6f51c04aa693868",
+        "domain": "procurement",
+        "pattern": "volume_tier",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [
+          "legitimate_activity"
+        ],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "17428208522bd035a1929c1e",
+        "domain": "margin",
+        "pattern": "discount_stacking",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [
+          "legitimate_activity"
+        ],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "18c4a58a53ee7c383964716c",
+        "domain": "procurement",
+        "pattern": "price_change",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_historical_loss": "68.36",
+          "preventable_outstanding_payment": "136.73"
+        },
+        "actual_exposure_usd": {
+          "observed_historical_loss": "68.36",
+          "preventable_outstanding_payment": "136.73"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "1ba05f80ad06039ee60dcd1a",
+        "domain": "procurement",
+        "pattern": "price_change",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [
+          "legitimate_activity"
+        ],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "1d0a71684cfe8e94ba55f0be",
+        "domain": "procurement",
+        "pattern": "volume_tier",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [
+          "legitimate_activity"
+        ],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "2051cc776a7289e02d8ce6cd",
+        "domain": "margin",
+        "pattern": "discount_stacking",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_policy_variance": "602.91"
+        },
+        "actual_exposure_usd": {
+          "observed_policy_variance": "602.91"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "2076d98d66f3d2b5acf35fd3",
+        "domain": "margin",
+        "pattern": "promotion_discount",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [
+          "legitimate_activity"
+        ],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "26bf30aaf1c2427bae0bd0ce",
+        "domain": "procurement",
+        "pattern": "unit_price",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_historical_loss": "104.00",
+          "preventable_outstanding_payment": "208.00"
+        },
+        "actual_exposure_usd": {
+          "observed_historical_loss": "104.00",
+          "preventable_outstanding_payment": "208.00"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "2e8de4601e11f65a9ee46ea7",
+        "domain": "procurement",
+        "pattern": "unit_price",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [
+          "legitimate_activity"
+        ],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "30d58e37e2d928586c67f373",
+        "domain": "expense",
+        "pattern": "similar_reference",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [
+          "legitimate_activity"
+        ],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "3341234e967c7d9076f7dbd3",
+        "domain": "margin",
+        "pattern": "product_margin",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "383853b2878e3ed81aedd843",
+        "domain": "procurement",
+        "pattern": "repeated_charge",
+        "label": "genuine",
+        "selected": 2,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_historical_loss": "42.64",
+          "preventable_outstanding_payment": "85.26"
+        },
+        "actual_exposure_usd": {
+          "observed_historical_loss": "42.64",
+          "preventable_outstanding_payment": "85.26"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "3c4db65013d4f4c4067480a6",
+        "domain": "procurement",
+        "pattern": "amendment",
+        "label": "ambiguous",
+        "selected": 0,
+        "observed_dispositions": [
+          "insufficient_evidence"
+        ],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "403fcb48ec6974de24d20cdc",
+        "domain": "procurement",
+        "pattern": "repeated_charge",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [
+          "legitimate_activity"
+        ],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "4157e954108229ffe0177f31",
+        "domain": "margin",
+        "pattern": "fulfillment_cost",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_policy_variance": "1248.00"
+        },
+        "actual_exposure_usd": {
+          "observed_policy_variance": "1248.00"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "4616a250841a3e72e9a4a05d",
+        "domain": "margin",
+        "pattern": "discount_stacking",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [
+          "legitimate_activity"
+        ],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "4838e93b3a11f865a51a3f6a",
+        "domain": "procurement",
+        "pattern": "unit_price",
+        "label": "ambiguous",
+        "selected": 0,
+        "observed_dispositions": [
+          "insufficient_evidence"
+        ],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "48abe8fc3d593cd9be0e908f",
+        "domain": "procurement",
+        "pattern": "amendment",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [
+          "legitimate_activity"
+        ],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "4de03407c7610d4ef179a1db",
+        "domain": "procurement",
+        "pattern": "price_change",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [
+          "legitimate_activity"
+        ],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "53e0c538707473856b56c22c",
+        "domain": "expense",
+        "pattern": "overlapping_service",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "legitimate_activity",
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_historical_loss": "965.25",
+          "preventable_outstanding_payment": "965.25"
+        },
+        "actual_exposure_usd": {
+          "observed_historical_loss": "965.25",
+          "preventable_outstanding_payment": "965.25"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "5cea913f74a17ba83f8464b8",
+        "domain": "expense",
+        "pattern": "overlapping_service",
+        "label": "ambiguous",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {
+          "observed_historical_loss": "1.00"
+        },
+        "absolute_classified_error_usd": "1.00",
+        "root_matches": null
+      },
+      {
+        "case": "639d6ff068afe0e9ad3a51d1",
+        "domain": "expense",
+        "pattern": "duplicate_invoice",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [
+          "legitimate_activity"
+        ],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "6857f933a45b8d3bfed5eb24",
+        "domain": "margin",
+        "pattern": "fulfillment_cost",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_policy_variance": "1278.00"
+        },
+        "actual_exposure_usd": {
+          "observed_policy_variance": "1278.00"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "6a0267f2ffd2e7c8cc6411a0",
+        "domain": "expense",
+        "pattern": "similar_reference",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "legitimate_activity",
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_historical_loss": "275.25",
+          "preventable_outstanding_payment": "275.25"
+        },
+        "actual_exposure_usd": {
+          "observed_historical_loss": "275.25",
+          "preventable_outstanding_payment": "275.25"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "6cf91229e2f6ca161e20b9a8",
+        "domain": "margin",
+        "pattern": "promotion_margin",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [
+          "legitimate_activity"
+        ],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "764309188508a514bb13ccd0",
+        "domain": "margin",
+        "pattern": "product_margin",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [
+          "legitimate_activity"
+        ],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "7ac18e8ac3b25424eabcbeaa",
+        "domain": "expense",
+        "pattern": "duplicate_invoice",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "legitimate_activity",
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_historical_loss": "357.00",
+          "preventable_outstanding_payment": "357.00"
+        },
+        "actual_exposure_usd": {
+          "observed_historical_loss": "357.00",
+          "preventable_outstanding_payment": "357.00"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "7f149ef246827390d5d99334",
+        "domain": "expense",
+        "pattern": "recurring_expense",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "legitimate_activity",
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_historical_loss": "631.13",
+          "preventable_outstanding_payment": "631.12"
+        },
+        "actual_exposure_usd": {
+          "observed_historical_loss": "294.53",
+          "preventable_outstanding_payment": "631.12"
+        },
+        "absolute_classified_error_usd": "336.60",
+        "root_matches": true
+      },
+      {
+        "case": "808ff5f8e0412b993a3c0463",
+        "domain": "expense",
+        "pattern": "overlapping_service",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "legitimate_activity",
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_historical_loss": "436.88",
+          "preventable_outstanding_payment": "436.87"
+        },
+        "actual_exposure_usd": {
+          "observed_historical_loss": "436.88",
+          "preventable_outstanding_payment": "436.87"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "8458eff73a5457ffc8c7dbd4",
+        "domain": "procurement",
+        "pattern": "repeated_charge",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [
+          "legitimate_activity"
+        ],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "859ea0f94614ce6adcce5986",
+        "domain": "expense",
+        "pattern": "duplicate_invoice",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "legitimate_activity",
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_historical_loss": "789.75",
+          "preventable_outstanding_payment": "789.75"
+        },
+        "actual_exposure_usd": {
+          "observed_historical_loss": "789.75",
+          "preventable_outstanding_payment": "789.75"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "859f479cc5b9730f0d25723a",
+        "domain": "expense",
+        "pattern": "duplicate_payment",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "85f3e9b2a0420afa53a7b68b",
+        "domain": "margin",
+        "pattern": "promotion_margin",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_policy_variance": "5545.92"
+        },
+        "actual_exposure_usd": {
+          "observed_policy_variance": "5545.92"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "8980854dcf0a115858735c6c",
+        "domain": "expense",
+        "pattern": "recurring_expense",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [
+          "legitimate_activity"
+        ],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "8dc849debbd6244ee06cb1e6",
+        "domain": "margin",
+        "pattern": "promotion_discount",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_policy_variance": "3753.32"
+        },
+        "actual_exposure_usd": {
+          "observed_policy_variance": "3753.32"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "976006acd4c326169fefd67f",
+        "domain": "expense",
+        "pattern": "overlapping_service",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [
+          "legitimate_activity"
+        ],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "a276c4598c20a539222e7f31",
+        "domain": "margin",
+        "pattern": "promotion_discount",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [
+          "legitimate_activity"
+        ],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "a4e26344185aafd1984eb1f3",
+        "domain": "expense",
+        "pattern": "recurring_expense",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "legitimate_activity",
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_historical_loss": "1060.50",
+          "preventable_outstanding_payment": "1060.50"
+        },
+        "actual_exposure_usd": {
+          "observed_historical_loss": "494.90",
+          "preventable_outstanding_payment": "1060.50"
+        },
+        "absolute_classified_error_usd": "565.60",
+        "root_matches": true
+      },
+      {
+        "case": "ae0dfc51dd340ff2283dccee",
+        "domain": "procurement",
+        "pattern": "repeated_charge",
+        "label": "genuine",
+        "selected": 2,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_historical_loss": "83.41",
+          "preventable_outstanding_payment": "166.83"
+        },
+        "actual_exposure_usd": {
+          "observed_historical_loss": "83.41",
+          "preventable_outstanding_payment": "166.83"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "b08e3f6c45dc028f408afcee",
+        "domain": "margin",
+        "pattern": "fulfillment_cost",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [
+          "legitimate_activity"
+        ],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "b0921cb77059f0800b540b59",
+        "domain": "procurement",
+        "pattern": "unit_price",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_historical_loss": "74.48",
+          "preventable_outstanding_payment": "148.96"
+        },
+        "actual_exposure_usd": {
+          "observed_historical_loss": "74.48",
+          "preventable_outstanding_payment": "148.96"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "b202cccd08d147f9beb72d40",
+        "domain": "margin",
+        "pattern": "promotion_margin",
+        "label": "ambiguous",
+        "selected": 0,
+        "observed_dispositions": [
+          "insufficient_evidence"
+        ],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "b6c198b4b4979dcabab8e5d4",
+        "domain": "expense",
+        "pattern": "similar_reference",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [
+          "legitimate_activity"
+        ],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "bb0969031a5271e58ab1b1ed",
+        "domain": "expense",
+        "pattern": "recurring_expense",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [
+          "legitimate_activity"
+        ],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "be0c1545cb4efe2c8b66661a",
+        "domain": "margin",
+        "pattern": "promotion_discount",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "bf19d79f9e67ccaa0f5e207f",
+        "domain": "margin",
+        "pattern": "product_margin",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_policy_variance": "1056.00"
+        },
+        "actual_exposure_usd": {
+          "observed_policy_variance": "1056.00"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "c42102aa3166c7952abc35ed",
+        "domain": "margin",
+        "pattern": "product_margin",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_policy_variance": "1194.00"
+        },
+        "actual_exposure_usd": {
+          "observed_policy_variance": "1194.00"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "ceef5e4a79d73bd6a5cca4b1",
+        "domain": "procurement",
+        "pattern": "amendment",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_historical_loss": "24.54",
+          "preventable_outstanding_payment": "49.09"
+        },
+        "actual_exposure_usd": {
+          "observed_historical_loss": "24.54",
+          "preventable_outstanding_payment": "49.09"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "cf09ae725bd8a376d583e8de",
+        "domain": "margin",
+        "pattern": "promotion_margin",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_policy_variance": "9948.96"
+        },
+        "actual_exposure_usd": {
+          "observed_policy_variance": "9948.96"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "d18ed9b948a6935526be6003",
+        "domain": "expense",
+        "pattern": "similar_reference",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "legitimate_activity",
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_historical_loss": "241.13",
+          "preventable_outstanding_payment": "241.12"
+        },
+        "actual_exposure_usd": {
+          "observed_historical_loss": "241.13",
+          "preventable_outstanding_payment": "241.12"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "d70a6423f6a8b46d4111c9d7",
+        "domain": "procurement",
+        "pattern": "unit_price",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_historical_loss": "44.58",
+          "preventable_outstanding_payment": "89.15"
+        },
+        "actual_exposure_usd": {
+          "observed_historical_loss": "44.58",
+          "preventable_outstanding_payment": "89.15"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "dbe030b21d8860780374f537",
+        "domain": "margin",
+        "pattern": "discount_stacking",
+        "label": "ambiguous",
+        "selected": 0,
+        "observed_dispositions": [
+          "insufficient_evidence"
+        ],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "dc187a6abf83fd77d68ce22e",
+        "domain": "procurement",
+        "pattern": "amendment",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [
+          "legitimate_activity"
+        ],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "e5730acbcde76f8e3cd7ef58",
+        "domain": "procurement",
+        "pattern": "volume_tier",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_historical_loss": "102.40",
+          "preventable_outstanding_payment": "204.80"
+        },
+        "actual_exposure_usd": {
+          "observed_historical_loss": "102.40",
+          "preventable_outstanding_payment": "204.80"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "e9dce6950290568caf01010d",
+        "domain": "expense",
+        "pattern": "duplicate_invoice",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [
+          "legitimate_activity"
+        ],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "ee73b79862e3afc80495299c",
+        "domain": "expense",
+        "pattern": "duplicate_invoice",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "legitimate_activity",
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_historical_loss": "242.25",
+          "preventable_outstanding_payment": "242.25"
+        },
+        "actual_exposure_usd": {
+          "observed_historical_loss": "242.25",
+          "preventable_outstanding_payment": "242.25"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "f3b6bedf9cceb6c979ef2b8b",
+        "domain": "expense",
+        "pattern": "duplicate_payment",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "f51fd6596a84297749af0d9b",
+        "domain": "procurement",
+        "pattern": "volume_tier",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_historical_loss": "64.53",
+          "preventable_outstanding_payment": "129.07"
+        },
+        "actual_exposure_usd": {
+          "observed_historical_loss": "64.53",
+          "preventable_outstanding_payment": "129.07"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "f925fcd7de0aa0db9f2b299a",
+        "domain": "procurement",
+        "pattern": "price_change",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_historical_loss": "220.28",
+          "preventable_outstanding_payment": "440.55"
+        },
+        "actual_exposure_usd": {
+          "observed_historical_loss": "220.28",
+          "preventable_outstanding_payment": "440.55"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "fefc97e1a82f473cd8020278",
+        "domain": "expense",
+        "pattern": "duplicate_payment",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_historical_loss": "168.19"
+        },
+        "actual_exposure_usd": {
+          "observed_historical_loss": "168.19"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      }
+    ],
+    "verification": [
+      {
+        "case": "025f9eb6978d450ca7e8346b",
+        "domain": "margin",
+        "pattern": "fulfillment_cost",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "0f19627a046ba37333715933",
+        "domain": "margin",
+        "pattern": "promotion_discount",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_policy_variance": "2489.13"
+        },
+        "actual_exposure_usd": {
+          "observed_policy_variance": "2489.13"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "0f5e23782184324477c445ea",
+        "domain": "margin",
+        "pattern": "promotion_discount",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_policy_variance": "897.00"
+        },
+        "actual_exposure_usd": {
+          "observed_policy_variance": "897.00"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "0feeef7a491ffd9f2557b00f",
+        "domain": "procurement",
+        "pattern": "unit_price",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "118154454d0f49cc3f8a1e11",
+        "domain": "expense",
+        "pattern": "duplicate_payment",
+        "label": "ambiguous",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {
+          "observed_historical_loss": "1.00"
+        },
+        "absolute_classified_error_usd": "1.00",
+        "root_matches": null
+      },
+      {
+        "case": "12957da89793bc89e3abd22d",
+        "domain": "expense",
+        "pattern": "duplicate_invoice",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "1657b6f0d6f51c04aa693868",
+        "domain": "procurement",
+        "pattern": "volume_tier",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "17428208522bd035a1929c1e",
+        "domain": "margin",
+        "pattern": "discount_stacking",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "18c4a58a53ee7c383964716c",
+        "domain": "procurement",
+        "pattern": "price_change",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_historical_loss": "68.36",
+          "preventable_outstanding_payment": "136.73"
+        },
+        "actual_exposure_usd": {
+          "observed_historical_loss": "68.36",
+          "preventable_outstanding_payment": "136.73"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "1ba05f80ad06039ee60dcd1a",
+        "domain": "procurement",
+        "pattern": "price_change",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "1d0a71684cfe8e94ba55f0be",
+        "domain": "procurement",
+        "pattern": "volume_tier",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "2051cc776a7289e02d8ce6cd",
+        "domain": "margin",
+        "pattern": "discount_stacking",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_policy_variance": "602.91"
+        },
+        "actual_exposure_usd": {
+          "observed_policy_variance": "602.91"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "2076d98d66f3d2b5acf35fd3",
+        "domain": "margin",
+        "pattern": "promotion_discount",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "26bf30aaf1c2427bae0bd0ce",
+        "domain": "procurement",
+        "pattern": "unit_price",
+        "label": "genuine",
+        "selected": 0,
+        "observed_dispositions": [],
+        "expected_exposure_usd": {
+          "observed_historical_loss": "104.00",
+          "preventable_outstanding_payment": "208.00"
+        },
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "312.00",
+        "root_matches": null
+      },
+      {
+        "case": "2e8de4601e11f65a9ee46ea7",
+        "domain": "procurement",
+        "pattern": "unit_price",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "30d58e37e2d928586c67f373",
+        "domain": "expense",
+        "pattern": "similar_reference",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "3341234e967c7d9076f7dbd3",
+        "domain": "margin",
+        "pattern": "product_margin",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "383853b2878e3ed81aedd843",
+        "domain": "procurement",
+        "pattern": "repeated_charge",
+        "label": "genuine",
+        "selected": 2,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_historical_loss": "42.64",
+          "preventable_outstanding_payment": "85.26"
+        },
+        "actual_exposure_usd": {
+          "observed_historical_loss": "42.64",
+          "preventable_outstanding_payment": "85.26"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "3c4db65013d4f4c4067480a6",
+        "domain": "procurement",
+        "pattern": "amendment",
+        "label": "ambiguous",
+        "selected": 0,
+        "observed_dispositions": [],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "403fcb48ec6974de24d20cdc",
+        "domain": "procurement",
+        "pattern": "repeated_charge",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "4157e954108229ffe0177f31",
+        "domain": "margin",
+        "pattern": "fulfillment_cost",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_policy_variance": "1248.00"
+        },
+        "actual_exposure_usd": {
+          "observed_policy_variance": "1248.00"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "4616a250841a3e72e9a4a05d",
+        "domain": "margin",
+        "pattern": "discount_stacking",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "4838e93b3a11f865a51a3f6a",
+        "domain": "procurement",
+        "pattern": "unit_price",
+        "label": "ambiguous",
+        "selected": 0,
+        "observed_dispositions": [],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "48abe8fc3d593cd9be0e908f",
+        "domain": "procurement",
+        "pattern": "amendment",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "4de03407c7610d4ef179a1db",
+        "domain": "procurement",
+        "pattern": "price_change",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "53e0c538707473856b56c22c",
+        "domain": "expense",
+        "pattern": "overlapping_service",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_historical_loss": "965.25",
+          "preventable_outstanding_payment": "965.25"
+        },
+        "actual_exposure_usd": {
+          "observed_historical_loss": "965.25",
+          "preventable_outstanding_payment": "965.25"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "5cea913f74a17ba83f8464b8",
+        "domain": "expense",
+        "pattern": "overlapping_service",
+        "label": "ambiguous",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {
+          "observed_historical_loss": "1.00"
+        },
+        "absolute_classified_error_usd": "1.00",
+        "root_matches": null
+      },
+      {
+        "case": "639d6ff068afe0e9ad3a51d1",
+        "domain": "expense",
+        "pattern": "duplicate_invoice",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "6857f933a45b8d3bfed5eb24",
+        "domain": "margin",
+        "pattern": "fulfillment_cost",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_policy_variance": "1278.00"
+        },
+        "actual_exposure_usd": {
+          "observed_policy_variance": "1278.00"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "6a0267f2ffd2e7c8cc6411a0",
+        "domain": "expense",
+        "pattern": "similar_reference",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_historical_loss": "275.25",
+          "preventable_outstanding_payment": "275.25"
+        },
+        "actual_exposure_usd": {
+          "observed_historical_loss": "275.25",
+          "preventable_outstanding_payment": "275.25"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "6cf91229e2f6ca161e20b9a8",
+        "domain": "margin",
+        "pattern": "promotion_margin",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "764309188508a514bb13ccd0",
+        "domain": "margin",
+        "pattern": "product_margin",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "7ac18e8ac3b25424eabcbeaa",
+        "domain": "expense",
+        "pattern": "duplicate_invoice",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_historical_loss": "357.00",
+          "preventable_outstanding_payment": "357.00"
+        },
+        "actual_exposure_usd": {
+          "observed_historical_loss": "357.00",
+          "preventable_outstanding_payment": "357.00"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "7f149ef246827390d5d99334",
+        "domain": "expense",
+        "pattern": "recurring_expense",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_historical_loss": "631.13",
+          "preventable_outstanding_payment": "631.12"
+        },
+        "actual_exposure_usd": {
+          "observed_historical_loss": "294.53",
+          "preventable_outstanding_payment": "631.12"
+        },
+        "absolute_classified_error_usd": "336.60",
+        "root_matches": true
+      },
+      {
+        "case": "808ff5f8e0412b993a3c0463",
+        "domain": "expense",
+        "pattern": "overlapping_service",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_historical_loss": "436.88",
+          "preventable_outstanding_payment": "436.87"
+        },
+        "actual_exposure_usd": {
+          "observed_historical_loss": "436.88",
+          "preventable_outstanding_payment": "436.87"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "8458eff73a5457ffc8c7dbd4",
+        "domain": "procurement",
+        "pattern": "repeated_charge",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "859ea0f94614ce6adcce5986",
+        "domain": "expense",
+        "pattern": "duplicate_invoice",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_historical_loss": "789.75",
+          "preventable_outstanding_payment": "789.75"
+        },
+        "actual_exposure_usd": {
+          "observed_historical_loss": "789.75",
+          "preventable_outstanding_payment": "789.75"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "859f479cc5b9730f0d25723a",
+        "domain": "expense",
+        "pattern": "duplicate_payment",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "85f3e9b2a0420afa53a7b68b",
+        "domain": "margin",
+        "pattern": "promotion_margin",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_policy_variance": "5545.92"
+        },
+        "actual_exposure_usd": {
+          "observed_policy_variance": "5545.92"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "8980854dcf0a115858735c6c",
+        "domain": "expense",
+        "pattern": "recurring_expense",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "8dc849debbd6244ee06cb1e6",
+        "domain": "margin",
+        "pattern": "promotion_discount",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_policy_variance": "3753.32"
+        },
+        "actual_exposure_usd": {
+          "observed_policy_variance": "3753.32"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "976006acd4c326169fefd67f",
+        "domain": "expense",
+        "pattern": "overlapping_service",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "a276c4598c20a539222e7f31",
+        "domain": "margin",
+        "pattern": "promotion_discount",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "a4e26344185aafd1984eb1f3",
+        "domain": "expense",
+        "pattern": "recurring_expense",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_historical_loss": "1060.50",
+          "preventable_outstanding_payment": "1060.50"
+        },
+        "actual_exposure_usd": {
+          "observed_historical_loss": "494.90",
+          "preventable_outstanding_payment": "1060.50"
+        },
+        "absolute_classified_error_usd": "565.60",
+        "root_matches": true
+      },
+      {
+        "case": "ae0dfc51dd340ff2283dccee",
+        "domain": "procurement",
+        "pattern": "repeated_charge",
+        "label": "genuine",
+        "selected": 0,
+        "observed_dispositions": [],
+        "expected_exposure_usd": {
+          "observed_historical_loss": "83.41",
+          "preventable_outstanding_payment": "166.83"
+        },
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "250.24",
+        "root_matches": null
+      },
+      {
+        "case": "b08e3f6c45dc028f408afcee",
+        "domain": "margin",
+        "pattern": "fulfillment_cost",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "b0921cb77059f0800b540b59",
+        "domain": "procurement",
+        "pattern": "unit_price",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_historical_loss": "74.48",
+          "preventable_outstanding_payment": "148.96"
+        },
+        "actual_exposure_usd": {
+          "observed_historical_loss": "74.48",
+          "preventable_outstanding_payment": "148.96"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "b202cccd08d147f9beb72d40",
+        "domain": "margin",
+        "pattern": "promotion_margin",
+        "label": "ambiguous",
+        "selected": 0,
+        "observed_dispositions": [],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "b6c198b4b4979dcabab8e5d4",
+        "domain": "expense",
+        "pattern": "similar_reference",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "bb0969031a5271e58ab1b1ed",
+        "domain": "expense",
+        "pattern": "recurring_expense",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "be0c1545cb4efe2c8b66661a",
+        "domain": "margin",
+        "pattern": "promotion_discount",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "bf19d79f9e67ccaa0f5e207f",
+        "domain": "margin",
+        "pattern": "product_margin",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_policy_variance": "1056.00"
+        },
+        "actual_exposure_usd": {
+          "observed_policy_variance": "1056.00"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "c42102aa3166c7952abc35ed",
+        "domain": "margin",
+        "pattern": "product_margin",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_policy_variance": "1194.00"
+        },
+        "actual_exposure_usd": {
+          "observed_policy_variance": "1194.00"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "ceef5e4a79d73bd6a5cca4b1",
+        "domain": "procurement",
+        "pattern": "amendment",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_historical_loss": "24.54",
+          "preventable_outstanding_payment": "49.09"
+        },
+        "actual_exposure_usd": {
+          "observed_historical_loss": "24.54",
+          "preventable_outstanding_payment": "49.09"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "cf09ae725bd8a376d583e8de",
+        "domain": "margin",
+        "pattern": "promotion_margin",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_policy_variance": "9948.96"
+        },
+        "actual_exposure_usd": {
+          "observed_policy_variance": "9948.96"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "d18ed9b948a6935526be6003",
+        "domain": "expense",
+        "pattern": "similar_reference",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_historical_loss": "241.13",
+          "preventable_outstanding_payment": "241.12"
+        },
+        "actual_exposure_usd": {
+          "observed_historical_loss": "241.13",
+          "preventable_outstanding_payment": "241.12"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "d70a6423f6a8b46d4111c9d7",
+        "domain": "procurement",
+        "pattern": "unit_price",
+        "label": "genuine",
+        "selected": 0,
+        "observed_dispositions": [],
+        "expected_exposure_usd": {
+          "observed_historical_loss": "44.58",
+          "preventable_outstanding_payment": "89.15"
+        },
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "133.73",
+        "root_matches": null
+      },
+      {
+        "case": "dbe030b21d8860780374f537",
+        "domain": "margin",
+        "pattern": "discount_stacking",
+        "label": "ambiguous",
+        "selected": 0,
+        "observed_dispositions": [],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "dc187a6abf83fd77d68ce22e",
+        "domain": "procurement",
+        "pattern": "amendment",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "e5730acbcde76f8e3cd7ef58",
+        "domain": "procurement",
+        "pattern": "volume_tier",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_historical_loss": "102.40",
+          "preventable_outstanding_payment": "204.80"
+        },
+        "actual_exposure_usd": {
+          "observed_historical_loss": "102.40",
+          "preventable_outstanding_payment": "204.80"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "e9dce6950290568caf01010d",
+        "domain": "expense",
+        "pattern": "duplicate_invoice",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "ee73b79862e3afc80495299c",
+        "domain": "expense",
+        "pattern": "duplicate_invoice",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_historical_loss": "242.25",
+          "preventable_outstanding_payment": "242.25"
+        },
+        "actual_exposure_usd": {
+          "observed_historical_loss": "242.25",
+          "preventable_outstanding_payment": "242.25"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "f3b6bedf9cceb6c979ef2b8b",
+        "domain": "expense",
+        "pattern": "duplicate_payment",
+        "label": "benign",
+        "selected": 0,
+        "observed_dispositions": [],
+        "expected_exposure_usd": {},
+        "actual_exposure_usd": {},
+        "absolute_classified_error_usd": "0",
+        "root_matches": null
+      },
+      {
+        "case": "f51fd6596a84297749af0d9b",
+        "domain": "procurement",
+        "pattern": "volume_tier",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_historical_loss": "64.53",
+          "preventable_outstanding_payment": "129.07"
+        },
+        "actual_exposure_usd": {
+          "observed_historical_loss": "64.53",
+          "preventable_outstanding_payment": "129.07"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "f925fcd7de0aa0db9f2b299a",
+        "domain": "procurement",
+        "pattern": "price_change",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_historical_loss": "220.28",
+          "preventable_outstanding_payment": "440.55"
+        },
+        "actual_exposure_usd": {
+          "observed_historical_loss": "220.28",
+          "preventable_outstanding_payment": "440.55"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      },
+      {
+        "case": "fefc97e1a82f473cd8020278",
+        "domain": "expense",
+        "pattern": "duplicate_payment",
+        "label": "genuine",
+        "selected": 1,
+        "observed_dispositions": [
+          "supported_candidate"
+        ],
+        "expected_exposure_usd": {
+          "observed_historical_loss": "168.19"
+        },
+        "actual_exposure_usd": {
+          "observed_historical_loss": "168.19"
+        },
+        "absolute_classified_error_usd": "0.00",
+        "root_matches": true
+      }
+    ]
+  },
+  "manifest_sha256": "4369d7ab2c7354920d7f81d945e238ae56efb9ad1fcaf28ae20671e4db7343c9"
+}

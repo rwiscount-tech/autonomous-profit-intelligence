@@ -1,0 +1,45 @@
+{
+  "population": {
+    "genuine": 30,
+    "benign": 30,
+    "ambiguous": 6
+  },
+  "supported": {
+    "tp": 30,
+    "fp": 0,
+    "fn": 0,
+    "tn": 30,
+    "precision": 1.0,
+    "recall": 1.0,
+    "financial_mae_usd_all_genuine": "30.07"
+  },
+  "verified": {
+    "tp": 30,
+    "fp": 0,
+    "fn": 0,
+    "tn": 30,
+    "precision": 1.0,
+    "recall": 1.0,
+    "financial_mae_usd_all_genuine": "30.07"
+  },
+  "accepted_findings": 32,
+  "traceable_verified_findings": 32,
+  "unsupported_verified_findings": 0,
+  "unadjudicated_verified_findings": 0,
+  "duplicate_eligible_economic_keys": 0,
+  "portfolio_aggregation_error_usd": "0.00",
+  "performance": {
+    "overview": {
+      "n": 10,
+      "median_ms": 9.899999999999999
+    },
+    "portfolio": {
+      "n": 10,
+      "median_ms": 11.55
+    },
+    "investigation_margin": {
+      "n": 3,
+      "median_ms": 3797.12
+    }
+  }
+}

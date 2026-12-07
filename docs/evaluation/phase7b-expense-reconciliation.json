@@ -1,0 +1,271 @@
+{
+  "fingerprint": "cd4ec24af7f29a82ee639bdabf29b6f2ff002028f57ed79ecbcd4c21d1558803",
+  "cases": [
+    {
+      "case_id": "7f149ef246827390d5d99334",
+      "opportunity_id": "ed9a3624b1477fd91c46aefb6b900a165983b360a657afe81a79f709f08522b6",
+      "discovery_finding_id": "e6f2ee0230ef03d9f4e51ceaad3b0a00",
+      "verification_id": "10425134-1198-49fb-811a-0e609be7285c",
+      "frozen": {
+        "observed_historical_loss": "631.13",
+        "preventable_outstanding_payment": "631.12"
+      },
+      "verified": {
+        "observed_historical_loss": "294.53",
+        "preventable_outstanding_payment": "631.12"
+      },
+      "absolute_difference": {
+        "observed_historical_loss": "336.60",
+        "preventable_outstanding_payment": "0.00"
+      },
+      "relative_difference": {
+        "observed_historical_loss": "0.5333291081076798757783657883",
+        "preventable_outstanding_payment": "0"
+      },
+      "source_cutoff_exclusive": "2025-01-01",
+      "overlap_days": 30,
+      "service_span_days": 30,
+      "gross_overlap": "1683.00",
+      "net_overlap_after_credits": "925.65",
+      "undisputed_duplicate_balance": "0.00",
+      "original_invoice": {
+        "id": "1a936245-ca24-45ac-9a4e-fcf7426a1c90",
+        "reference": "IN-90026884254B8",
+        "vendor_id": "c2371ae0-4926-4000-a29c-125c52d8558a",
+        "issued_on": "2023-04-01",
+        "total": "1577.81",
+        "service_reference": "SV-7E7D2E4856F8D",
+        "start_date": "2023-04-01",
+        "end_date": "2023-05-01",
+        "service_amount": "1683.00",
+        "store_id": "c100dbc5-2c8a-4045-9aeb-8bf22c575308",
+        "gross": "1683.00",
+        "credits": [
+          {
+            "id": "49bed14d-0c03-48a7-8e3c-29f8568f0a47",
+            "amount": "-105.19",
+            "posted_on": "2023-04-02"
+          }
+        ],
+        "credits_total": "105.19",
+        "allocations": [
+          {
+            "id": "27b09435-8c1e-4d1f-9ce8-1bdcfaea379f",
+            "amount": "525.94",
+            "payment_id": "24e9d2e1-3925-49ac-920a-b0827b86bf4b",
+            "payment_amount": "525.94",
+            "paid_on": "2023-04-04",
+            "vendor_id": "c2371ae0-4926-4000-a29c-125c52d8558a",
+            "allocated_all": "525.94"
+          },
+          {
+            "id": "699ca8cb-22ea-4ff7-bb74-102c30eb8aaf",
+            "amount": "1051.87",
+            "payment_id": "982eeb13-7628-47fe-8628-53552a84d86e",
+            "payment_amount": "1051.87",
+            "paid_on": "2023-04-05",
+            "vendor_id": "c2371ae0-4926-4000-a29c-125c52d8558a",
+            "allocated_all": "1051.87"
+          }
+        ],
+        "cash": "1577.81",
+        "net_payable": "1577.81",
+        "lines": [
+          {
+            "id": "834ac203-32af-4fbe-a501-da20eeec3e94",
+            "quantity": 1,
+            "unit_price": "1683.00"
+          }
+        ]
+      },
+      "duplicate_invoice": {
+        "id": "a85ba597-61cc-440b-b820-adabb025db9c",
+        "reference": "IN-F40652778654",
+        "vendor_id": "c2371ae0-4926-4000-a29c-125c52d8558a",
+        "issued_on": "2023-04-01",
+        "total": "925.65",
+        "service_reference": "SV-7E7D2E4856F8D",
+        "start_date": "2023-04-01",
+        "end_date": "2023-05-01",
+        "service_amount": "1683.00",
+        "store_id": "c100dbc5-2c8a-4045-9aeb-8bf22c575308",
+        "gross": "1683.00",
+        "credits": [
+          {
+            "id": "ab867417-232e-4dde-bad1-c8a64c5f6dc7",
+            "amount": "-420.75",
+            "posted_on": "2023-04-02"
+          },
+          {
+            "id": "b657ab82-7d03-46bf-9997-4e78a620d67e",
+            "amount": "-336.60",
+            "posted_on": "2023-04-03"
+          }
+        ],
+        "credits_total": "757.35",
+        "allocations": [
+          {
+            "id": "7aa8edc0-4a24-4e4f-abd5-6611b9fcb46e",
+            "amount": "98.18",
+            "payment_id": "e186a07d-e3d6-4632-b51e-855e924e4545",
+            "payment_amount": "98.18",
+            "paid_on": "2023-04-04",
+            "vendor_id": "c2371ae0-4926-4000-a29c-125c52d8558a",
+            "allocated_all": "98.18"
+          },
+          {
+            "id": "50c60dcb-fcd8-4c1d-9efa-7be32a2ae41c",
+            "amount": "196.35",
+            "payment_id": "3e813120-a8bf-491f-bc2b-5c06420f50cb",
+            "payment_amount": "196.35",
+            "paid_on": "2023-04-05",
+            "vendor_id": "c2371ae0-4926-4000-a29c-125c52d8558a",
+            "allocated_all": "196.35"
+          }
+        ],
+        "cash": "294.53",
+        "net_payable": "925.65",
+        "lines": [
+          {
+            "id": "b8616bf3-cea4-4cc5-a42f-94687f603b90",
+            "quantity": 1,
+            "unit_price": "1683.00"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "a4e26344185aafd1984eb1f3",
+      "opportunity_id": "479ed9ec91a77608fb7f9657af15a2ff25e5bb9a40070de4b3933b1219838b8f",
+      "discovery_finding_id": "c497caffbdd0a42f33f4b8694c862c9b",
+      "verification_id": "f2988dc1-95f4-4da4-ae92-5bd821d2de04",
+      "frozen": {
+        "observed_historical_loss": "1060.50",
+        "preventable_outstanding_payment": "1060.50"
+      },
+      "verified": {
+        "observed_historical_loss": "494.90",
+        "preventable_outstanding_payment": "1060.50"
+      },
+      "absolute_difference": {
+        "observed_historical_loss": "565.60",
+        "preventable_outstanding_payment": "0.00"
+      },
+      "relative_difference": {
+        "observed_historical_loss": "0.5333333333333333333333333333",
+        "preventable_outstanding_payment": "0"
+      },
+      "source_cutoff_exclusive": "2025-01-01",
+      "overlap_days": 30,
+      "service_span_days": 30,
+      "gross_overlap": "2828.00",
+      "net_overlap_after_credits": "1555.40",
+      "undisputed_duplicate_balance": "0.00",
+      "original_invoice": {
+        "id": "2da67eb1-05e0-4707-ab1d-2f1ac10e082a",
+        "reference": "IN-5A35A46E997A6",
+        "vendor_id": "adb0d705-d70f-4918-b9fa-ea002f5bfb0c",
+        "issued_on": "2023-04-01",
+        "total": "2651.25",
+        "service_reference": "SV-9CAB1B126C83A",
+        "start_date": "2023-04-01",
+        "end_date": "2023-05-01",
+        "service_amount": "2828.00",
+        "store_id": "67dc6646-ccc4-48bc-9bdd-4f4852bd1eed",
+        "gross": "2828.00",
+        "credits": [
+          {
+            "id": "ba84d877-edde-4f0a-84de-3d613245159f",
+            "amount": "-176.75",
+            "posted_on": "2023-04-02"
+          }
+        ],
+        "credits_total": "176.75",
+        "allocations": [
+          {
+            "id": "372d1844-2cbd-418d-b7de-853611281abc",
+            "amount": "883.75",
+            "payment_id": "bf17e752-d23b-4e25-8e8f-f4644cf048e2",
+            "payment_amount": "883.75",
+            "paid_on": "2023-04-04",
+            "vendor_id": "adb0d705-d70f-4918-b9fa-ea002f5bfb0c",
+            "allocated_all": "883.75"
+          },
+          {
+            "id": "4aedb0a2-6c40-4edc-96c8-9eeb74223a25",
+            "amount": "1767.50",
+            "payment_id": "30a5ed0a-9506-4853-aefa-ea90c83ff2d4",
+            "payment_amount": "1767.50",
+            "paid_on": "2023-04-05",
+            "vendor_id": "adb0d705-d70f-4918-b9fa-ea002f5bfb0c",
+            "allocated_all": "1767.50"
+          }
+        ],
+        "cash": "2651.25",
+        "net_payable": "2651.25",
+        "lines": [
+          {
+            "id": "3a4668fe-478b-4f86-82c8-d16dda9d90de",
+            "quantity": 1,
+            "unit_price": "2828.00"
+          }
+        ]
+      },
+      "duplicate_invoice": {
+        "id": "7045084b-ab86-42dc-8ad3-5a420dfe2ed9",
+        "reference": "IN-95F187C95226A",
+        "vendor_id": "adb0d705-d70f-4918-b9fa-ea002f5bfb0c",
+        "issued_on": "2023-04-01",
+        "total": "1555.40",
+        "service_reference": "SV-9CAB1B126C83A",
+        "start_date": "2023-04-01",
+        "end_date": "2023-05-01",
+        "service_amount": "2828.00",
+        "store_id": "67dc6646-ccc4-48bc-9bdd-4f4852bd1eed",
+        "gross": "2828.00",
+        "credits": [
+          {
+            "id": "81c07c0e-32a8-4b14-8b04-f3b8ccd806da",
+            "amount": "-707.00",
+            "posted_on": "2023-04-02"
+          },
+          {
+            "id": "23f410b1-51df-4eb7-bae6-710cfad11385",
+            "amount": "-565.60",
+            "posted_on": "2023-04-03"
+          }
+        ],
+        "credits_total": "1272.60",
+        "allocations": [
+          {
+            "id": "8a2a482a-b6b3-40d9-b6e1-da7b383e9aea",
+            "amount": "164.97",
+            "payment_id": "e21e775a-e675-4d74-8fd5-c72b078132d3",
+            "payment_amount": "164.97",
+            "paid_on": "2023-04-04",
+            "vendor_id": "adb0d705-d70f-4918-b9fa-ea002f5bfb0c",
+            "allocated_all": "164.97"
+          },
+          {
+            "id": "84763a7c-1592-4fb9-8c2a-02813e6eefa4",
+            "amount": "329.93",
+            "payment_id": "032de9a1-cacc-4eb1-8f52-9e7b49d77a8e",
+            "payment_amount": "329.93",
+            "paid_on": "2023-04-05",
+            "vendor_id": "adb0d705-d70f-4918-b9fa-ea002f5bfb0c",
+            "allocated_all": "329.93"
+          }
+        ],
+        "cash": "494.90",
+        "net_payable": "1555.40",
+        "lines": [
+          {
+            "id": "335bbe43-3ae1-4866-8b8b-78562ae0a69d",
+            "quantity": 1,
+            "unit_price": "2828.00"
+          }
+        ]
+      }
+    }
+  ]
+}

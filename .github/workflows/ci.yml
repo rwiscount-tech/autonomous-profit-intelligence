@@ -1,0 +1,39 @@
+name: Application checks
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OPENAI_API_KEY: ''
+      COMPOSE_PROJECT_NAME: api-ci
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: Validate and start PostgreSQL
+        run: |
+          docker compose --env-file .env.example config --quiet
+          docker compose --env-file .env.example up --build --wait db
+      - name: Prepare test database and run backend tests
+        run: |
+          docker compose --env-file .env.example exec -T db sh -ec 'createdb -U "$POSTGRES_USER" profit_intelligence_phase2_test'
+          docker compose --env-file .env.example exec -T db sh /docker-entrypoint-initdb.d/10-enterprise-roles.sh profit_intelligence_phase2_test
+          docker compose --env-file .env.example --profile data build data
+          docker compose --env-file .env.example --profile data run --no-deps --rm -T -e POSTGRES_DB=profit_intelligence_phase2_test data migrate
+          docker compose --env-file .env.example --profile data run --no-deps --rm -T -e POSTGRES_DB=profit_intelligence_phase2_test --entrypoint python data -m pytest -q -p no:cacheprovider
+      - name: Check frontend
+        run: |
+          docker compose --env-file .env.example build frontend
+          docker compose --env-file .env.example run --no-deps --rm -T frontend npm test
+          docker compose --env-file .env.example run --no-deps --rm -T frontend npm run typecheck
+          docker compose --env-file .env.example run --no-deps --rm -T frontend npm run build
+      - name: Stop the CI project
+        if: always()
+        run: docker compose --env-file .env.example down
